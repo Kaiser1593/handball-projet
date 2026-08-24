@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Championnat d'Europe de handball : histoire, records et résultats des éditions masculines et féminines.">
   <title>Championnat d'Europe - Handball World</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
 
 <header>
   <div class="container">
     <h1>Handball World</h1>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav>
       <ul>
         <li><a href="index.html">Accueil</a></li> 
@@ -120,9 +123,10 @@
 
 <footer>
   <div class="container">
-    <p>&copy; 2025 Handball World. Tous droits réservés.</p>
+    <p>&copy; <span id="year">2025</span> Handball World. Tous droits réservés.</p>
   </div>
 </footer>
 
+<script src="script.js" defer></script>
 </body>
 </html>

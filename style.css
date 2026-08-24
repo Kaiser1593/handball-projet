@@ -90,11 +90,6 @@ nav a:hover {
   background: #f0f0f0;
 }
 
-.dropdown:hover .dropdown-menu,
-.dropdown:focus-within .dropdown-menu {
-  display: block;
-}
-
 .hero {
   background: #2c3e50;
   color: white;
@@ -166,6 +161,18 @@ nav a:hover {
 
 .card:hover {
   transform: translateY(-5px);
+}
+
+.card img {
+  display: block;
+  max-width: 80px;
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  font-weight: normal;
 }
 
 .actus {
@@ -275,4 +282,133 @@ footer {
   height: auto;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.group-standings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.group-standings > ul {
+  flex: 1;
+  min-width: 240px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.group-standings ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* === Menu mobile === */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+@media (min-width: 769px) {
+  .dropdown:hover .dropdown-menu,
+  .dropdown:focus-within .dropdown-menu {
+    display: block;
+  }
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  header .container {
+    position: relative;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav > ul {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  nav.nav-open > ul {
+    display: flex;
+  }
+
+  nav ul li {
+    width: 100%;
+  }
+
+  nav a {
+    display: block;
+  }
+
+  .dropdown-menu {
+    display: none;
+    position: static;
+    box-shadow: none;
+    background: #142049;
+    border-radius: 0;
+    min-width: 0;
+  }
+
+  .dropdown.dropdown-open .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-menu a {
+    color: white;
+    padding-left: 2rem;
+  }
+
+  .dropdown-menu a:hover {
+    background: #1a2b57;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .intro h3,
+  .actus h3 {
+    font-size: 1.4rem;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .card {
+    text-align: center;
+  }
+
+  .super-bloc,
+  .bloc {
+    padding: 1.5rem;
+  }
+
+  .gallery img {
+    width: 100%;
+  }
+
+  .contact-container form,
+  .form-group {
+    width: 100%;
+  }
 }

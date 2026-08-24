@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toute l'actualité du handball : Ligue des Champions, sélections nationales, transferts et grands rendez-vous internationaux.">
   <title>Actualités - Handball World</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
 
 <header>
   <div class="container">
     <h1>Handball World</h1>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav>
       <ul>
         <li><a href="index.html">Accueil</a></li>
@@ -44,6 +47,24 @@
     <h2>🗞️ Dernières actualités du handball</h2>
 
     <section class="bloc">
+      <h3><a href="actualites/article7.html">Handball féminin : une dynamique en pleine croissance</a></h3>
+      <p><em>Publié le 3 avril 2026</em></p>
+      <p>Professionnalisation des championnats, audience en hausse, nouvelle génération de joueuses : le handball féminin poursuit son essor à l'échelle européenne et mondiale.</p>
+    </section>
+
+    <section class="bloc">
+      <h3><a href="actualites/article6.html">Handball moderne : pourquoi le jeu est de plus en plus rapide</a></h3>
+      <p><em>Publié le 10 février 2026</em></p>
+      <p>Jeu en supériorité numérique généralisé, ailiers relanceurs, analyse de données : tour d'horizon des tendances qui accélèrent le handball de haut niveau.</p>
+    </section>
+
+    <section class="bloc">
+      <h3><a href="actualites/article5.html">Ligue des Champions 2025-2026 : coup d'envoi d'une nouvelle saison</a></h3>
+      <p><em>Publié le 5 septembre 2025</em></p>
+      <p>Barcelone, Kiel, Magdebourg, Nantes... la nouvelle campagne européenne a démarré, avec en ligne de mire le Final Four de la Lanxess Arena de Cologne.</p>
+    </section>
+
+    <section class="bloc">
       <h3><a href="actualites/article1.html">Final Four 2025 : une édition très attendue à Cologne</a></h3>
       <p><em>Publié le 28 mai 2025</em></p>
       <p>Le Final Four de la Ligue des Champions masculine se déroulera les 14 et 15 juin 2025 à la Lanxess Arena de Cologne. Nantes, Barcelone, Berlin et Magdebourg s’affronteront pour décrocher la couronne européenne dans une ambiance électrique !</p>
@@ -65,7 +86,7 @@
 
     <section class="bloc">
       <h3><a href="actualites/article4.html">Les Bleuets U21 - Saison 2024/2025</a></h3>
-      <p><em>Publié le 25 avril 2025</em></p>
+      <p><em>Publié le 7 juin 2025</em></p>
       <p>La saison 2024-2025 restera comme une année prometteuse pour l'équipe de France U21 masculine de handball.</p>
     </section>
 
@@ -75,9 +96,10 @@
 
 <footer>
   <div class="container">
-    <p>&copy; 2025 Handball World - Tous droits réservés</p>
+    <p>&copy; <span id="year">2025</span> Handball World - Tous droits réservés</p>
   </div>
 </footer>
 
+<script src="script.js" defer></script>
 </body>
 </html>

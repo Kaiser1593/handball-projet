@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Final Four 2025 de la Ligue des Champions masculine se joue à Cologne avec Barcelone, Magdebourg, Berlin et Nantes.">
   <title>Final Four 2025 : une édition très attendue à Cologne</title>
   <link rel="stylesheet" href="../style.css">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <style>
     .article-header {
       text-align: center;
@@ -42,9 +44,10 @@
 <header>
     <div class="container">
       <h1>Handball World</h1>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
       <nav>
         <ul>
-          <li><a href="../index.html" class="active">Accueil</a></li>
+          <li><a href="../index.html">Accueil</a></li>
           <li class="dropdown">
             <a>À propos ▼</a>
             <ul class="dropdown-menu">
@@ -62,7 +65,7 @@
             </ul>
           </li>
           <li><a href="../joueurs.html">Clubs & Joueurs</a></li>
-          <li><a href="../actualite.html">Actualités</a></li>
+          <li><a href="../actualite.html" class="active">Actualités</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -98,9 +101,10 @@
 
 <footer>
   <div class="container">
-    <p>&copy; 2025 Handball World - Tous droits réservés</p>
+    <p>&copy; <span id="year">2025</span> Handball World - Tous droits réservés</p>
   </div>
 </footer>
 
+<script src="../script.js" defer></script>
 </body>
 </html>

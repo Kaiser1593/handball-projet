@@ -3,13 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Handball World : actualités, histoire, règles, compétitions et grands joueurs du handball, le site de référence pour tous les passionnés.">
   <title>Accueil - Handball World</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
   <header>
     <div class="container">
       <h1>Handball World</h1>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
       <nav>
         <ul>
           <li><a href="index.html" class="active">Accueil</a></li>
@@ -41,7 +44,7 @@
     <section class="hero">
       <div class="container">
         <h2>Bienvenue sur <span style="color: #ff6600">Handball World</span> !</h2>
-        <p>Le site incontournable pour tous les passionnés de handball ⚽</p>
+        <p>Le site incontournable pour tous les passionnés de handball 🤾</p>
         <a href="actualite.html" class="cta-button">Voir les dernières actualités</a>
       </div>
     </section>
@@ -63,14 +66,14 @@
         <h3>🗞️ À la une</h3>
         <div class="articles">
           <article>
-            <h4>🏅 Final Four 2025 : une édition très attendue à Cologne</h4>
-            <p>Le Final Four de la Ligue des Champions masculine se déroulera les 14 et 15 juin 2025.</p>
-            <a href="actualites/article1.html">Lire l'article →</a>
+            <h4>👑 Handball féminin : une dynamique en pleine croissance</h4>
+            <p>Professionnalisation des championnats, audience en hausse : le handball féminin poursuit son essor.</p>
+            <a href="actualites/article7.html">Lire l'article →</a>
           </article>
           <article>
-            <h4>👑 Györ et Metz stars du handball féminin européen</h4>
-            <p>Le Final Four féminin s’est conclu sur une superbe victoire de Györi Audi ETO KC face à Odense.</p>
-            <a href="actualites/article2.html">Lire l'article →</a>
+            <h4>⚡ Handball moderne : pourquoi le jeu est de plus en plus rapide</h4>
+            <p>Supériorité numérique, ailiers relanceurs, data : les tendances qui accélèrent le handball actuel.</p>
+            <a href="actualites/article6.html">Lire l'article →</a>
           </article>
         </div>
       </div>
@@ -79,8 +82,9 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2025 Handball World - Tous droits réservés</p>
+      <p>&copy; <span id="year">2025</span> Handball World - Tous droits réservés</p>
     </div>
   </footer>
+<script src="script.js" defer></script>
 </body>
 </html>
