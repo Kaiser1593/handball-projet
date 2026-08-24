@@ -451,6 +451,13 @@ footer {
   color: var(--muted);
 }
 
+#live-standings td {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
 /* === Article pages === */
 .article-header {
   text-align: center;
